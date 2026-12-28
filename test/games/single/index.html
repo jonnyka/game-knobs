@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>body { margin: 0; background: #223344; }</style>
+<!-- <script>const OLD = 99;</script> -->
+<script type="application/json" id="data">{ "n": 12 }</script>
+</head>
+<body>
+<canvas id="c" width="600" height="300"></canvas>
+<script>
+  /* A second script further down reads
+     these values. */
+
+  // how fast the box moves
+  const SPEED = 3;
+  const LOOK = { box: "#ff8800", size: 40 };
+</script>
+<script>
+  const ctx = document.getElementById('c').getContext('2d');
+  const TALL = 60;
+  let t = 0;
+  function price() {
+    const gold = 25;
+    return `$${gold}`;
+  }
+  function loop() {
+    requestAnimationFrame(loop);
+    t += SPEED;
+    ctx.clearRect(0, 0, 600, 300);
+    ctx.fillStyle = LOOK.box;
+    ctx.fillRect(t % 600, 100, LOOK.size, LOOK.size);
+    window.seen = { speed: SPEED, size: LOOK.size, tall: TALL, price: price() };
+  }
+  loop();
+</script>
+</body>
+</html>
