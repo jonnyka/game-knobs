@@ -5,10 +5,12 @@ Sliders for the numbers and colours that are already in your browser game's code
 ![Dragging jump, speed and colour sliders while the game runs](docs/demo.gif)
 
 ```
-npm install -g github:jonnyka/game-knobs
+npm install -g game-knobs
 cd my-game
 knobs
 ```
+
+To try it without installing, run `npx game-knobs` in your game's folder.
 
 Your game opens with a panel on the right. There is nothing to add to the code. game-knobs reads the source, finds every number, colour and on/off value, and lists them under the names you gave them.
 

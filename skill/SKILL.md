@@ -3,7 +3,7 @@ name: knobs
 description: Put live sliders and colour pickers on the numbers and colours in a running browser game, so the user sets the values by eye and saves them into the source. Use when the user wants to tune a size, speed, colour, light, timing or shake, asks for sliders, or when two guesses at the same value did not land.
 ---
 
-`knobs` opens a browser game with a panel over its source values. The game needs no changes. It works with Vite and with plain HTML and JavaScript. `<game>` is the game's folder, such as `.`. If the command is missing, install it with `npm install -g github:jonnyka/game-knobs`.
+`knobs` opens a browser game with a panel over its source values. The game needs no changes. It works with Vite and with plain HTML and JavaScript. `<game>` is the game's folder, such as `.`. If the command is missing, install it with `npm install -g game-knobs`.
 
 1. Find the values with `knobs find <game> <words>`. Read the code around each hit and pick the 3 to 12 values that control what the user described.
 2. Make a board. Give each value a sensible range and a plain note.
