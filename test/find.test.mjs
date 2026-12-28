@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
 
-const HOME = realpathSync(mkdtempSync(join(tmpdir(), 'knobs-find-')));
+const HOME = realpathSync.native(mkdtempSync(join(tmpdir(), 'knobs-find-')));
 process.env.KNOBS_HOME = join(HOME, 'home');
 const { findGame, findVite, portFor, settings, viteConfig } = await import('../lib/store.mjs');
 
